@@ -1,8 +1,8 @@
 # Aplikasi Simulasi CRUD MySQL dengan Kriptografi Simetris Stream XOR
 
-**Mata Kuliah**: Kriptografi dan Steganografi (`IF505`) — Sesi 6 (Implementasi Kriptografi untuk Pelindungan Data Pribadi)  
-**Mahasiswa**: Ilham Maulana  
-**Program Studi**: PJJ Informatika — Universitas Siber Asia (UNSIA)
+**Mata Kuliah**: Kriptografi dan Steganografi (`IF505`) - Sesi 6 (Implementasi Kriptografi untuk Pelindungan Data Pribadi)  
+**Mahasiswa**: Ilham Maulana (NIM: `240401010216`)  
+**Program Studi**: PJJ Informatika, Universitas Siber Asia (UNSIA)
 
 ---
 
